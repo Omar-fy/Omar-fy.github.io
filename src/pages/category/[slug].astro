@@ -1,0 +1,10 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import { categories, categorySlug, posts, href, routeFor, formatDate } from '../../lib.js';
+export function getStaticPaths(){return categories.map((name)=>({params:{slug:categorySlug(name)},props:{name}}));}
+const {name}=Astro.props; const list=posts.filter((p)=>p.categories.includes(name)).sort((a,b)=>b.date.localeCompare(a.date)); const moduleIndex=categories.indexOf(name)+1;
+const text=(html='')=>html.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
+---
+<Shell title={name} description={`Archive entries filed under ${name}.`} canonicalPath={`/category/${categorySlug(name)}/`}>
+ <main id="main" class="wrap listing-page module-list-page"><div class="breadcrumbs"><a href={href('/university-work/')}>UNIVERSITY WORK</a><span>/</span><span>MODULE {String(moduleIndex).padStart(2,'0')}</span></div><p class="eyebrow">MODULE {String(moduleIndex).padStart(2,'0')} / {String(list.length).padStart(2,'0')} POSTS</p><h1>{name}<span class="accent-dot">.</span></h1><p class="listing-intro">Posts and projects filed under this university module. Select an entry to read the original submission.</p><div class="journal-list">{list.map((post,i)=><a href={href(routeFor(post))} class="journal-row"><span class="row-no">{String(i+1).padStart(2,'0')}</span><span class="row-category">{post.categories[0]}</span><span class="row-title"><strong>{post.title}</strong><small>{text(post.excerpt||post.content).slice(0,140)}…</small></span><time>{formatDate(post.date)}</time><b class="row-arrow">↗</b></a>)}</div><p class="back-link"><a href={href('/university-work/')}>← BACK TO MODULE DIRECTORY</a> <span>/</span> <a href={href('/journal/')}>ALL MODULE POSTS</a></p></main>
+</Shell>

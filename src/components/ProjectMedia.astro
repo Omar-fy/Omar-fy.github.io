@@ -1,0 +1,48 @@
+---
+import mediaByProject from '../data/project-media.json';
+const { title, compact = false } = Astro.props;
+const media = mediaByProject[title] || {};
+const videos = compact ? (media.videos || []).slice(0, 1) : (media.videos || []);
+const imageLimit = compact && title === 'Oneiro' ? 2 : compact ? 1 : Infinity;
+const images = (media.images || []).slice(0, imageLimit);
+---
+{(videos.length || images.length) && <div class="project-media-shell">
+<div class:list={['project-media', compact && 'project-media-compact', compact && title === 'Oneiro' && 'project-media-pair']} aria-label={`${title} media previews`}>
+  {videos.map((video) => <figure><video controls playsinline preload="none" aria-label={video.label}><source src={video.src} /></video><figcaption>{video.label}</figcaption></figure>)}
+  {images.map((image) => <figure><a class="project-image-link" href={image.src} data-image-viewer data-image-alt={image.alt} data-image-caption={`${title} / ${image.label || 'GAME ART'}`} aria-label={`View full size: ${image.alt}`} aria-haspopup="dialog"><img src={image.src} alt={image.alt} loading="lazy" /><span class="image-view-hint" aria-hidden="true">＋ VIEW</span></a><figcaption>{title} / {image.label || 'GAME ART'}</figcaption></figure>)}
+</div>
+{images.length > 0 && <dialog class="project-lightbox" aria-label={`${title} image viewer`}>
+  <button class="project-lightbox-close" type="button" data-lightbox-close aria-label="Close image viewer">×</button>
+  <figure><img data-lightbox-image alt="" /><figcaption data-lightbox-caption></figcaption></figure>
+</dialog>}
+</div>}
+<script>
+  document.addEventListener('click', (event) => {
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+
+    const close = target.closest<HTMLButtonElement>('[data-lightbox-close]');
+    if (close) {
+      close.closest('dialog')?.close();
+      return;
+    }
+
+    const trigger = target.closest<HTMLAnchorElement>('[data-image-viewer]');
+    if (trigger) {
+      event.preventDefault();
+      const shell = trigger.closest('.project-media-shell');
+      const dialog = shell?.querySelector<HTMLDialogElement>('.project-lightbox');
+      const image = dialog?.querySelector<HTMLImageElement>('[data-lightbox-image]');
+      const caption = dialog?.querySelector<HTMLElement>('[data-lightbox-caption]');
+      if (dialog && image) {
+        image.src = trigger.href;
+        image.alt = trigger.dataset.imageAlt || '';
+        if (caption) caption.textContent = trigger.dataset.imageCaption || '';
+        dialog.showModal();
+      }
+      return;
+    }
+
+    if (target.matches('dialog.project-lightbox')) target.closest('dialog')?.close();
+  });
+</script>

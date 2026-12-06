@@ -1,0 +1,55 @@
+---
+import '../styles/global.css';
+import { href } from '../lib.js';
+const { title = 'Omar Yussuf', description = 'Creative computing projects and university work by Omar Yussuf.', canonicalPath = Astro.url.pathname } = Astro.props;
+const canonical = new URL(href(canonicalPath), Astro.site);
+const pageTitle = title === 'Omar Yussuf' ? title : `${title} — Omar Yussuf`;
+---
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL(href('/cloud-mark.svg'), Astro.site)} />
+    <meta name="theme-color" content="#eaf2f5" />
+    <link rel="icon" type="image/svg+xml" href={href('/cloud-mark.svg')} />
+    <slot name="head" />
+    <script type="application/ld+json" set:html={JSON.stringify({ '@context':'https://schema.org', '@type':'Person', name:'Omar Yussuf', url:Astro.site, email:'yussf.om05@gmail.com', description })}></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href={href('/')} aria-label="Omar Yussuf home"><span class="brand-mark">OY</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu">MENU <span>+</span></button>
+      <nav class="main-nav" id="site-menu" aria-label="Main navigation"><a href={href('/')}>Home</a><a href={href('/projects/')}>Projects</a><a href={href('/university-work/')}>University work</a></nav>
+    </header>
+    <slot />
+    <footer class="site-footer"><div class="footer-mark">OY<span>☁</span></div><p>CREATIVE COMPUTING<br />PROJECTS & COURSEWORK.</p><div class="footer-links"><a href="https://github.com/Omar-fy" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="mailto:yussf.om05@gmail.com">CONTACT ↗</a></div><small>© {new Date().getFullYear()} OMAR YUSSUF <span>PROJECTS / UNIVERSITY WORK</span></small></footer>
+    <div class="bubble-cursor" aria-hidden="true"><span></span></div>
+    <script is:inline>
+      const menu = document.querySelector('.main-nav');
+      document.querySelector('.menu-toggle')?.addEventListener('click', () => {
+        const open = menu.classList.toggle('is-open');
+        document.querySelector('.menu-toggle')?.setAttribute('aria-expanded', String(open));
+      });
+      const cursor = document.querySelector('.bubble-cursor');
+      if (window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && cursor) {
+        document.documentElement.classList.add('bubble-cursor-on');
+        let x = -100, y = -100, tx = x, ty = y;
+        const move = (event) => { tx = event.clientX; ty = event.clientY; };
+        const tick = () => { x += (tx - x) * .2; y += (ty - y) * .2; cursor.style.setProperty('--cursor-x', `${x}px`); cursor.style.setProperty('--cursor-y', `${y}px`); requestAnimationFrame(tick); };
+        window.addEventListener('pointermove', move, { passive: true });
+        document.addEventListener('pointerover', (event) => cursor.classList.toggle('is-hover', Boolean(event.target.closest('a,button'))));
+        requestAnimationFrame(tick);
+      } else cursor?.remove();
+    </script>
+  </body>
+</html>

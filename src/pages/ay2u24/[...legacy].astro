@@ -1,0 +1,16 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import { entries, href, routeFor } from '../../lib.js';
+export function getStaticPaths() {
+  return entries.filter((entry) => !(entry.type === 'page' && entry.title === 'Home')).map((entry) => ({
+    params: { legacy: routeFor(entry).replace(/^\/+|\/+$/g, '') }, props: { entry }
+  }));
+}
+const { entry } = Astro.props;
+const destination = href(routeFor(entry));
+---
+<Shell title="Address moved" description={`The archive entry ${entry.title} moved to its new address.`} canonicalPath={routeFor(entry)}>
+  <Fragment slot="head"><meta http-equiv="refresh" content={`0;url=${destination}`} /></Fragment>
+  <main id="main" class="wrap not-found"><p class="eyebrow">ADDRESS UPDATE / {entry.type.toUpperCase()}</p><h1>{entry.title}<span class="accent-dot">.</span></h1><p>This file has moved. Continue to its new address.</p><a class="pixel-cta" href={destination}>CONTINUE ↗</a></main>
+  <script is:inline define:vars={{ destination }}>window.location.replace(destination);</script>
+</Shell>

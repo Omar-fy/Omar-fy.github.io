@@ -1,0 +1,20 @@
+{
+  "SQUISH": {
+    "videos": [
+      { "src": "/assets/projects/demos/squish-demo.mov", "label": "SQUISH installation demo" },
+      { "src": "/assets/projects/demos/squish-body-demo.mov", "label": "SQUISH body tracking demo" }
+    ]
+  },
+  "AgriSense": {
+    "videos": [
+      { "src": "/assets/projects/demos/agrisense-demo.mov", "label": "AgriSense project demo" }
+    ]
+  },
+  "Oneiro": {
+    "images": [
+      { "src": "/assets/projects/oneiro/dreamscape.png", "alt": "Oneiro title screen set against the dreamlike outer space scene", "label": "01 / TITLE SCREEN" },
+      { "src": "/assets/projects/oneiro/orange-city.png", "alt": "Oneiro gameplay scene with the red hooded character and dialogue", "label": "02 / GAMEPLAY" },
+      { "src": "/assets/projects/oneiro/tower-in-clouds.png", "alt": "A tower rising above clouds in Oneiro", "label": "03 / CLOUD TOWER" }
+    ]
+  }
+}

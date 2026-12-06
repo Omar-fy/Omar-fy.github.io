@@ -1,0 +1,40 @@
+---
+import { posts, categories, categorySlug, href, formatDate } from '../lib.js';
+const modules=categories.map((name,index)=>{
+ const entries=posts.filter((post)=>post.categories.includes(name)).sort((a,b)=>b.date.localeCompare(a.date));
+ return {name,index:index+1,entries,latest:entries[0]};
+});
+---
+<main id="main" class="wrap university-page">
+  <div class="breadcrumbs"><a href={href('/')}>HOME</a><span>/</span><span>UNIVERSITY WORK</span></div>
+  <header class="portfolio-title university-title"><p class="eyebrow">COURSEWORK / MODULE ARCHIVE</p><h1>Learning in<br /><span>progress.</span></h1><p class="portfolio-deck">Projects, research, experiments and reflections. Choose a module to browse its posts.</p><div class="module-totals"><span><b>{String(modules.length).padStart(2,'0')}</b> MODULES</span><span><b>{String(posts.length).padStart(2,'0')}</b> POSTS</span><a href="#modules">BROWSE MODULES ↓</a></div><img class="university-title-art" src={href('/assets/illustrations/cloud-archive.svg')} alt="" width="184" height="142" /></header>
+  <section class="module-directory" id="modules"><div class="directory-heading"><p class="eyebrow">THE MODULES / SELECT ONE TO OPEN ITS POSTS</p><span>INDEX 01—{String(modules.length).padStart(2,'0')}</span></div>
+    <div class="module-tools"><label class="module-search"><img src={href('/assets/icons/search-line.svg')} alt="" width="18" height="18" /><span class="visually-hidden">Search modules</span><input id="module-filter" type="search" placeholder="Find a module" autocomplete="off" /><kbd>/</kbd></label><p class="module-results" aria-live="polite">Showing <b data-module-results>{modules.length}</b> of {modules.length} modules</p></div>
+    {modules.map((module)=><a class="module-row" data-module-row data-module-name={module.name.toLocaleLowerCase()} href={href(`/category/${categorySlug(module.name)}/`)}><span class="module-no">M{String(module.index).padStart(2,'0')}</span><span class="module-name"><strong>{module.name}</strong><small>Latest: {module.latest.title} <i>·</i> {formatDate(module.latest.date)}</small></span><span class="module-count">{String(module.entries.length).padStart(2,'0')} POSTS</span><span class="module-arrow">↗</span></a>)}
+    <p class="module-empty" hidden>No modules match that search.</p>
+  </section>
+</main>
+<script>
+  const filter = document.querySelector<HTMLInputElement>('#module-filter');
+  const rows = [...document.querySelectorAll<HTMLElement>('[data-module-row]')];
+  const resultCount = document.querySelector<HTMLElement>('[data-module-results]');
+  const emptyState = document.querySelector<HTMLElement>('.module-empty');
+  filter?.addEventListener('input', () => {
+    const query = filter.value.trim().toLocaleLowerCase();
+    const visibleCount = rows.reduce((count, row) => {
+      const matches = row.dataset.moduleName?.includes(query) ?? false;
+      row.hidden = !matches;
+      return count + Number(matches);
+    }, 0);
+    if (resultCount) resultCount.textContent = String(visibleCount).padStart(2, '0');
+    if (emptyState) emptyState.hidden = visibleCount !== 0;
+  });
+  filter?.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') { filter.value = ''; filter.dispatchEvent(new Event('input')); }
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === '/' && !event.metaKey && !event.ctrlKey && !event.altKey && !/INPUT|TEXTAREA/.test((event.target as HTMLElement)?.tagName ?? '')) {
+      event.preventDefault(); filter?.focus();
+    }
+  });
+</script>

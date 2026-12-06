@@ -1,0 +1,72 @@
+[
+  {
+    "title": "Mini Engine",
+    "description": "A small 2D game engine in C++17 using SDL2 with physics, ECS components, and debug tools.",
+    "technologies": [
+      "C++",
+      "SDL2",
+      "Engine"
+    ],
+    "url": "https://github.com/Omar-fy/mini_engine"
+  },
+  {
+    "title": "Sensor App",
+    "description": "Data collection and sensor interface application for environmental or IoT-based systems.",
+    "technologies": [
+      "IoT",
+      "Sensors",
+      "Data"
+    ],
+    "url": "https://github.com/Omar-fy/Sensor-app"
+  },
+  {
+    "title": "SQUISH",
+    "description": "Hand-tracking interactive particle installation using ML5.js, p5.js, and real-time gesture control.",
+    "technologies": [
+      "AI Vision",
+      "p5.js",
+      "WebGL"
+    ],
+    "url": "https://github.com/Omar-fy/squish-installation"
+  },
+  {
+    "title": "Tech Odyssey",
+    "description": "NFC-based interactive narrative game exploring AI governance and surveillance ethics.",
+    "technologies": [
+      "Raspberry Pi",
+      "NFC",
+      "Story Game"
+    ],
+    "url": "https://github.com/Omar-fy/tech-odyssey"
+  },
+  {
+    "title": "Oneiro",
+    "description": "Unity-based dream platformer with narrative depth, multiple endings, and original audio design.",
+    "technologies": [
+      "Unity",
+      "C#",
+      "Game Dev"
+    ],
+    "url": "https://github.com/Omar-fy/Oneiro"
+  },
+  {
+    "title": "AgriSense",
+    "description": "ML-powered agricultural insight pipeline using FastAPI, anomaly detection, and sensor data analysis.",
+    "technologies": [
+      "Python",
+      "FastAPI",
+      "ML"
+    ],
+    "url": "https://github.com/Omar-fy/agrisense"
+  },
+  {
+    "title": "AgriSense 2.0",
+    "description": "Next-generation extension of AgriSense with improved pipelines, analytics, and system architecture.",
+    "technologies": [
+      "Python",
+      "ML Systems",
+      "Upgrade"
+    ],
+    "url": "https://github.com/Omar-fy/agrisense-2.0"
+  }
+]

@@ -1,0 +1,10 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import { href } from '../../lib.js';
+const destination = href('/');
+---
+<Shell title="Address moved" description="The archive home moved to its new address." canonicalPath="/">
+  <Fragment slot="head"><meta http-equiv="refresh" content={`0;url=${destination}`} /></Fragment>
+  <main id="main" class="wrap not-found"><p class="eyebrow">ADDRESS UPDATE / HOME</p><h1>New home<br /><em>found.</em></h1><p>This archive moved. Continue to its new home.</p><a class="pixel-cta" href={destination}>CONTINUE ↗</a></main>
+  <script is:inline define:vars={{ destination }}>window.location.replace(destination);</script>
+</Shell>

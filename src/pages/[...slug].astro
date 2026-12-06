@@ -1,0 +1,21 @@
+---
+import Shell from '../layouts/Shell.astro';
+import { entries, href, routeFor, formatDate, renderContent } from '../lib.js';
+import ProfessionalWork from '../components/ProfessionalWork.astro';
+import UniversityIndex from '../components/UniversityIndex.astro';
+export function getStaticPaths() { return entries.map((entry) => ({ params: { slug: routeFor(entry).replace(/^\/+|\/+$/g, '') }, props: { entry } })); }
+const { entry } = Astro.props;
+const desc = (entry.excerpt || entry.content).replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim().slice(0, 155);
+const related = entry.type === 'post' ? entries.filter((x) => x.type === 'post' && x.slug !== entry.slug && x.categories.some((c) => entry.categories.includes(c))).slice(0,3) : [];
+---
+<Shell title={entry.slug==='projects'?'Projects':entry.slug==='university-work'?'University Work':entry.title} description={desc} canonicalPath={routeFor(entry)}>
+  {entry.slug==='projects' ? <ProfessionalWork /> : entry.slug==='university-work' ? <UniversityIndex /> : <>
+  <main id="main" class="wrap content-page">
+    <div class="breadcrumbs"><a href={href('/')}>INDEX</a><span>/</span><a href={href(entry.type==='post'?'/journal/':'/')}>{entry.type==='post'?'JOURNAL':'PAGES'}</a><span>/</span><span>{entry.slug.toUpperCase()}</span></div>
+    <header class="article-head"><div class="article-kicker"><span>{entry.type==='post'?'FIELD NOTE':'ARCHIVE PAGE'}</span><span>{entry.type==='post'?formatDate(entry.date):'OMAR YUSSUF'}</span></div><h1>{entry.title}</h1>{entry.type==='post' && <div class="article-tags">{entry.categories.map((c) => <a href={href(`/category/${c.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'')}/`)}>{c}</a>)}</div>}</header>
+    <div class="article-layout"><aside class="article-aside"><span>DOCUMENT<br />{entry.id}</span><span>ORIGINAL SLUG<br />/{entry.slug}/</span>{entry.type==='post' && <span>READING<br />~{Math.max(1,Math.ceil(entry.wordCount/220))} MIN</span>}</aside><article class="prose" set:html={renderContent(entry) || '<p>Contact Omar by email to start a conversation.</p>'} /></div>
+    {entry.slug==='year-3' && <div class="contact-cta"><p>OPEN CHANNEL / 01</p><a href="mailto:yussf.om05@gmail.com">YUSSF.OM05@GMAIL.COM ↗</a></div>}
+    {related.length>0 && <section class="related"><p class="eyebrow">RELATED FILES / SAME THREAD</p><div>{related.map((r)=><a href={href(routeFor(r))}>{r.title}<span>↗</span></a>)}</div></section>}
+  </main>
+  </>}
+</Shell>

@@ -1,0 +1,6539 @@
+[
+  {
+    "path": "Icons 2.0 2/CREATOR/Duetone_Style.gif",
+    "dimensions": "90x90",
+    "ratio": 1.0,
+    "subject": "Duetone Style",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/CREATOR/FAVICON 500%.png",
+    "dimensions": "660x660",
+    "ratio": 1.0,
+    "subject": "FAVICON 500%",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "favicon",
+    "dominantColors": [
+      "#707080",
+      "#808090",
+      "#606080",
+      "#b0b0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/CREATOR/Header.png",
+    "dimensions": "272x128",
+    "ratio": 2.125,
+    "subject": "Header",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "brand header or hero",
+    "dominantColors": [
+      "#606070",
+      "#808090",
+      "#9090a0",
+      "#707080"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/CREATOR/LightMode 500%t.gif",
+    "dimensions": "480x160",
+    "ratio": 3.0,
+    "subject": "LightMode 500%t",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#90a0b0",
+      "#506080",
+      "#607090",
+      "#405070"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/CREATOR/LightMode.gif",
+    "dimensions": "96x32",
+    "ratio": 3.0,
+    "subject": "LightMode",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#90a0b0",
+      "#506080",
+      "#607090",
+      "#405070"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/CREATOR/Light_style-icons.gif",
+    "dimensions": "95x95",
+    "ratio": 1.0,
+    "subject": "Light style icons",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/CREATOR/Solid_Style.gif",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "Solid Style",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/CREATOR/border-image.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "border image",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#ffffff",
+      "#f0ffff"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/Duetone_Style11.png",
+    "dimensions": "16x19",
+    "ratio": 0.842,
+    "subject": "Duetone Style11",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/Duetone_Style12.png",
+    "dimensions": "16x19",
+    "ratio": 0.842,
+    "subject": "Duetone Style12",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/alarm-clock.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "alarm clock",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/arrow-right.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow right",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#202040",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/arrow-up-from-bracket.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow up from bracket",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0c0",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/arrow-up.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow up",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#202040",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/backward.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "backward",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/bars.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bars",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#c0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/bolt.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bolt",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/bomb.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bomb",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#101030",
+      "#303040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/bookmark.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bookmark",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/calendar-days.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "calendar days",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#303040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/camera-retro.png",
+    "dimensions": "18x16",
+    "ratio": 1.125,
+    "subject": "camera retro",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#404050"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/caret-up.png",
+    "dimensions": "9x9",
+    "ratio": 1.0,
+    "subject": "caret up",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/check.png",
+    "dimensions": "14x13",
+    "ratio": 1.077,
+    "subject": "check",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/circle-exclamtion.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle exclamtion",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#b0a0a0",
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/circle-half-stroke.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle half stroke",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#e0d0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/circle-xmark.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle xmark",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/circle.info.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle.info",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#c0b0a0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/clipboard.png",
+    "dimensions": "11x15",
+    "ratio": 0.733,
+    "subject": "clipboard",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#908080"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/cloud.png",
+    "dimensions": "14x9",
+    "ratio": 1.556,
+    "subject": "cloud",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/comment.png",
+    "dimensions": "14x12",
+    "ratio": 1.167,
+    "subject": "comment",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/download.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "download",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/envelope.png",
+    "dimensions": "18x14",
+    "ratio": 1.286,
+    "subject": "envelope",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/file (1).png",
+    "dimensions": "14x18",
+    "ratio": 0.778,
+    "subject": "file",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#a0a090"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/file (2).png",
+    "dimensions": "14x18",
+    "ratio": 0.778,
+    "subject": "file",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/film.png",
+    "dimensions": "18x15",
+    "ratio": 1.2,
+    "subject": "film",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#a0a090"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/filter.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "filter",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/fire.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "fire",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/folder-open.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "folder open",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/folder.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "folder",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/font.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "font",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#e0e0d0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/gear.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "gear",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#000020"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/gift.png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "gift",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/grid-2.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "grid 2",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/heart.png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "heart",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/house.png",
+    "dimensions": "18x17",
+    "ratio": 1.059,
+    "subject": "house",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/image.png",
+    "dimensions": "18x16",
+    "ratio": 1.125,
+    "subject": "image",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/list.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "list",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/location-dot.png",
+    "dimensions": "12x14",
+    "ratio": 0.857,
+    "subject": "location dot",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/magnifying-glass.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "magnifying glass",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#e0d0c0",
+      "#202030",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/minus.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "minus",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/money-bill.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "money bill",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#101030",
+      "#303040",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/paperclip.png",
+    "dimensions": "18x19",
+    "ratio": 0.947,
+    "subject": "paperclip",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/pen-nib.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen nib",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/pen-to-square.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen to square",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/pen.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/plus.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "plus",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/print.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "print",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#e0d0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/rotate-left.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "rotate left",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/share-from-square.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "share from square",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/share.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "share",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/shield-halved.png",
+    "dimensions": "11x13",
+    "ratio": 0.846,
+    "subject": "shield halved",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#000020"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/sparkles.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "sparkles",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/tag.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "tag",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#e0d0c0",
+      "#d0c0b0",
+      "#c0b0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/trash.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "trash",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#b0a0a0",
+      "#303040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/umbrella.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "umbrella",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#e0d0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/user.png",
+    "dimensions": "15x17",
+    "ratio": 0.882,
+    "subject": "user",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/video.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "video",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#303040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/volume.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "volume",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#101030",
+      "#c0c0b0",
+      "#102040",
+      "#102030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/wand-magic-sparkles.png",
+    "dimensions": "15x16",
+    "ratio": 0.938,
+    "subject": "wand magic sparkles",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#e0d0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Duetone/Sprites/png/xmark.png",
+    "dimensions": "11x11",
+    "ratio": 1.0,
+    "subject": "xmark",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#c0b0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/Light_style-icons41.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "Light style icons41",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/arrow-right.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "arrow right",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/arrow-up.png",
+    "dimensions": "13x13",
+    "ratio": 1.0,
+    "subject": "arrow up",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/bars.png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "bars",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/bell.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "bell",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/bolt 1.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bolt 1",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/bolt.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bolt",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/bomb.png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "bomb",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/calendar-days (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "calendar days",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/calendar-days (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "calendar days",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/camera-retro (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "camera retro",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/camera-retro (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "camera retro",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/caret-up (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "caret up",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/caret-up (2).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "caret up",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/check.png",
+    "dimensions": "13x13",
+    "ratio": 1.0,
+    "subject": "check",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/circle-info.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle info",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/circle-xmark.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle xmark",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/cloud (1).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "cloud",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/cloud (2).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "cloud",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/comment (1).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "comment",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/comment (2).png",
+    "dimensions": "14x14",
+    "ratio": 1.0,
+    "subject": "comment",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/download (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "download",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/download (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "download",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/envelope (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "envelope",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/envelope (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "envelope",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/file (1).png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "file",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/file (2).png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "file",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/film 1.png",
+    "dimensions": "18x15",
+    "ratio": 1.2,
+    "subject": "film 1",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/film.png",
+    "dimensions": "18x15",
+    "ratio": 1.2,
+    "subject": "film",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/gear 1.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "gear 1",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/gear.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "gear",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/grid-2 1.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "grid 2 1",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/grid-2.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "grid 2",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/hearth.png",
+    "dimensions": "14x14",
+    "ratio": 1.0,
+    "subject": "hearth",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/house (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "house",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/house (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "house",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/image (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "image",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/image (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "image",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/list 1.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "list 1",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/list.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "list",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/location-dot.png",
+    "dimensions": "14x14",
+    "ratio": 1.0,
+    "subject": "location dot",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/magnifying-glass.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "magnifying glass",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/paperclip.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "paperclip",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/pen-nib (1).png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "pen nib",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/pen-nib (2).png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "pen nib",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/rotate-left.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "rotate left",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/shield-halved.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "shield halved",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/user (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "user",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/user (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "user",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/wand-magic-sparkles (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "wand magic sparkles",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/wand-magic-sparkles (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "wand magic sparkles",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/Light/sprites/xmark.png",
+    "dimensions": "13x13",
+    "ratio": 1.0,
+    "subject": "xmark",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/alarm-clock.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "alarm clock",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/arrow-right.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow right",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/arrow-up-from-bracket.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow up from bracket",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/arrow-up.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/backward.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "backward",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/bars.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bars",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/bell1.png",
+    "dimensions": "16x19",
+    "ratio": 0.842,
+    "subject": "bell1",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/bell2.png",
+    "dimensions": "16x19",
+    "ratio": 0.842,
+    "subject": "bell2",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/bolt.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bolt",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/bomb.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bomb",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/bookmark.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bookmark",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/calendar-days.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "calendar days",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/camera-retro.png",
+    "dimensions": "18x16",
+    "ratio": 1.125,
+    "subject": "camera retro",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/caret-up.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "caret up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/circle-exclamtion.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle exclamtion",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/circle-half-stroke.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle half stroke",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/circle-xmark.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle xmark",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/circle.info.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle.info",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/clipboard.png",
+    "dimensions": "11x15",
+    "ratio": 0.733,
+    "subject": "clipboard",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/cloud.png",
+    "dimensions": "14x9",
+    "ratio": 1.556,
+    "subject": "cloud",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/comment.png",
+    "dimensions": "14x12",
+    "ratio": 1.167,
+    "subject": "comment",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/envelope.png",
+    "dimensions": "18x14",
+    "ratio": 1.286,
+    "subject": "envelope",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/file .png",
+    "dimensions": "14x18",
+    "ratio": 0.778,
+    "subject": "file ",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/film.png",
+    "dimensions": "18x15",
+    "ratio": 1.2,
+    "subject": "film",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/filter.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "filter",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/fire.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "fire",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/folder-open.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "folder open",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/folder.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "folder",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/font.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "font",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/gear.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "gear",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/gift.png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "gift",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/grid-2.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "grid 2",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/heart.png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "heart",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/house.png",
+    "dimensions": "18x17",
+    "ratio": 1.059,
+    "subject": "house",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/image.png",
+    "dimensions": "18x16",
+    "ratio": 1.125,
+    "subject": "image",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/list.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "list",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/location-dot.png",
+    "dimensions": "12x14",
+    "ratio": 0.857,
+    "subject": "location dot",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/magnifying-glass.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "magnifying glass",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/minus.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "minus",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/paperclip.png",
+    "dimensions": "18x19",
+    "ratio": 0.947,
+    "subject": "paperclip",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/pen-nib.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen nib",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/pen-to-square.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen to square",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/pen.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/plus.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "plus",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/print.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "print",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/rotate-left.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "rotate left",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/share-from-square.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "share from square",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/share.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "share",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/sparkles.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "sparkles",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/tag.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "tag",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/trash.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "trash",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/video.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "video",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 2/solid/png/volume.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "volume",
+    "category": "pixel graphic",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#101030",
+      "#202030",
+      "#102040",
+      "#102030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/5Stars.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "5Stars",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/Duetone_Style11.png",
+    "dimensions": "16x17",
+    "ratio": 0.941,
+    "subject": "Duetone Style11",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/Duetone_Style12.png",
+    "dimensions": "16x17",
+    "ratio": 0.941,
+    "subject": "Duetone Style12",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/alarm-clock.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "alarm clock",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/arrow-right.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow right",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/arrow-up-from-bracket.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow up from bracket",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/arrow-up.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/backward.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "backward",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/bars.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bars",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/bell1.png",
+    "dimensions": "16x19",
+    "ratio": 0.842,
+    "subject": "bell1",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/bell2.png",
+    "dimensions": "16x19",
+    "ratio": 0.842,
+    "subject": "bell2",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/bolt.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bolt",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/bomb.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bomb",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/bookmark.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bookmark",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/buy.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "buy",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/calendar-days.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "calendar days",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/camera-retro.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "camera retro",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/caret-up.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "caret up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/circle-exclamtion.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle exclamtion",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/circle-half-stroke.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle half stroke",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/circle-xmark.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle xmark",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/circle.info.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle.info",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/clipboard.png",
+    "dimensions": "11x15",
+    "ratio": 0.733,
+    "subject": "clipboard",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/cloud.png",
+    "dimensions": "14x9",
+    "ratio": 1.556,
+    "subject": "cloud",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/code.png",
+    "dimensions": "20x17",
+    "ratio": 1.176,
+    "subject": "code",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/comment.png",
+    "dimensions": "14x12",
+    "ratio": 1.167,
+    "subject": "comment",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/comments.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "comments",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/cursor.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "cursor",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/eliminated.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "eliminated",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/envelope.png",
+    "dimensions": "18x14",
+    "ratio": 1.286,
+    "subject": "envelope",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/envelopeNew.png",
+    "dimensions": "18x14",
+    "ratio": 1.286,
+    "subject": "envelopeNew",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/file .png",
+    "dimensions": "14x18",
+    "ratio": 0.778,
+    "subject": "file ",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/film.png",
+    "dimensions": "18x15",
+    "ratio": 1.2,
+    "subject": "film",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/filter.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "filter",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/fire.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "fire",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/folder-open.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "folder open",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/folder.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "folder",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/font.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "font",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/gameControl.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "gameControl",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/gear.png",
+    "dimensions": "14x14",
+    "ratio": 1.0,
+    "subject": "gear",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/gift.png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "gift",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/globe.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "globe",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/grid-2.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "grid 2",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/grill-hot.png",
+    "dimensions": "16x17",
+    "ratio": 0.941,
+    "subject": "grill hot",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/heart.png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "heart",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/house.png",
+    "dimensions": "18x17",
+    "ratio": 1.059,
+    "subject": "house",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/image.png",
+    "dimensions": "18x16",
+    "ratio": 1.125,
+    "subject": "image",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/keySquare.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "keySquare",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/list.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "list",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/location-dot.png",
+    "dimensions": "12x14",
+    "ratio": 0.857,
+    "subject": "location dot",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/magnifying-glass.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "magnifying glass",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/microphone.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "microphone",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/mine.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "mine",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/minus.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "minus",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/minusSize.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "minusSize",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/mouse.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "mouse",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/move.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "move",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/owner.png",
+    "dimensions": "17x16",
+    "ratio": 1.062,
+    "subject": "owner",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/paperclip.png",
+    "dimensions": "18x19",
+    "ratio": 0.947,
+    "subject": "paperclip",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/pause.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pause",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/pen-nib.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen nib",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/pen-to-square.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen to square",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/pen.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/plus.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "plus",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/plusSize.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "plusSize",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/print.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "print",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/rocket.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "rocket",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/rotate-left.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "rotate left",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/select.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "select",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/share-from-square.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "share from square",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/share.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "share",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/skeleton.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "skeleton",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/sparkles.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "sparkles",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/sun.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "sun",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/tag.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "tag",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/text.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "text",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/thumbs-down.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "thumbs down",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#101020",
+      "#202040",
+      "#101010"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/thumbs-up.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "thumbs up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#101020",
+      "#202040",
+      "#101010"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/thumbtack.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "thumbtack",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/trash.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "trash",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/video.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "video",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/01_Solid/volume.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "volume",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/5Stars.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "5Stars",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/Light_style-icons41.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "Light style icons41",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/armor.png",
+    "dimensions": "17x16",
+    "ratio": 1.062,
+    "subject": "armor",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/arrow-right.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "arrow right",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/arrow-up.png",
+    "dimensions": "13x13",
+    "ratio": 1.0,
+    "subject": "arrow up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/backTwo.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "backTwo",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/backward.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "backward",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/bars.png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "bars",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/bell.png",
+    "dimensions": "16x17",
+    "ratio": 0.941,
+    "subject": "bell",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/bolt 1.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bolt 1",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/bolt.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bolt",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/bomb.png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "bomb",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/buy.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "buy",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/calendar-days (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "calendar days",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/calendar-days (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "calendar days",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/camera-retro (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "camera retro",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/camera-retro (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "camera retro",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/caret-up (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "caret up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/caret-up (2).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "caret up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/check.png",
+    "dimensions": "13x13",
+    "ratio": 1.0,
+    "subject": "check",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/circle-info.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle info",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/circle-xmark.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle xmark",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/cloud (1).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "cloud",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/cloud (2).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "cloud",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/code.png",
+    "dimensions": "19x17",
+    "ratio": 1.118,
+    "subject": "code",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/comment (1).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "comment",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/comment (2).png",
+    "dimensions": "14x14",
+    "ratio": 1.0,
+    "subject": "comment",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/comments.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "comments",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/cursor.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "cursor",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/download (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "download",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/download (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "download",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/envelope (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "envelope",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/envelope (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "envelope",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/envelopeNew.png",
+    "dimensions": "18x14",
+    "ratio": 1.286,
+    "subject": "envelopeNew",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/file (1).png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "file",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/file (2).png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "file",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/film 1.png",
+    "dimensions": "18x15",
+    "ratio": 1.2,
+    "subject": "film 1",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/film.png",
+    "dimensions": "18x15",
+    "ratio": 1.2,
+    "subject": "film",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/filter.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "filter",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/gameControl.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "gameControl",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/gear 1.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "gear 1",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/gear.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "gear",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/globe.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "globe",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/grid-2 1.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "grid 2 1",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/grid-2.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "grid 2",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/grill-hot.png",
+    "dimensions": "16x17",
+    "ratio": 0.941,
+    "subject": "grill hot",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/hearth.png",
+    "dimensions": "14x14",
+    "ratio": 1.0,
+    "subject": "hearth",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/house (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "house",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/house (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "house",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/image (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "image",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/image (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "image",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/keySquare.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "keySquare",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/list 1.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "list 1",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/list.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "list",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/location-dot.png",
+    "dimensions": "14x14",
+    "ratio": 1.0,
+    "subject": "location dot",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/magnifying-glass.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "magnifying glass",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/microphone.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "microphone",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/mine.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "mine",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/minusSize.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "minusSize",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/mouse.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "mouse",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/move.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "move",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/music.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "music",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/nextTwo.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "nextTwo",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/nextward.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "nextward",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/owner.png",
+    "dimensions": "17x16",
+    "ratio": 1.062,
+    "subject": "owner",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/paperclip.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "paperclip",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/pause.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pause",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/pen-nib (1).png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "pen nib",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/pen-nib (2).png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "pen nib",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/plusSize.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "plusSize",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/print.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "print",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/rocket.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "rocket",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/rotate-left.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "rotate left",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/shield-halved.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "shield halved",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/skeleton.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "skeleton",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/sparkles.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "sparkles",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/sun.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "sun",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/tag.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "tag",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/text.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "text",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/thumbs-down.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "thumbs down",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/thumbs-up.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "thumbs up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/thumbtack.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "thumbtack",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/umbrella.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "umbrella",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/user (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "user",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/user (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "user",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/wand-magic-sparkles (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "wand magic sparkles",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/wand-magic-sparkles (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "wand magic sparkles",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/02_Light/xmark.png",
+    "dimensions": "13x13",
+    "ratio": 1.0,
+    "subject": "xmark",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/5Stars.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "5Stars",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0d0c0",
+      "#c0c0a0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/Duetone_Style11.png",
+    "dimensions": "16x17",
+    "ratio": 0.941,
+    "subject": "Duetone Style11",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/Duetone_Style12.png",
+    "dimensions": "16x17",
+    "ratio": 0.941,
+    "subject": "Duetone Style12",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/alarm-clock.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "alarm clock",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/arrow-right.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow right",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#202040",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/arrow-up-from-bracket.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow up from bracket",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0c0",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/arrow-up.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "arrow up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#202040",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/backTwo.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "backTwo",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/backward.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "backward",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/bars.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bars",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#c0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/bolt.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bolt",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/bomb.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bomb",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#101030",
+      "#303040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/bookmark.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bookmark",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/buy.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "buy",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/calendar-days.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "calendar days",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#303040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/camera-retro.png",
+    "dimensions": "18x16",
+    "ratio": 1.125,
+    "subject": "camera retro",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#404050"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/caret-up.png",
+    "dimensions": "9x9",
+    "ratio": 1.0,
+    "subject": "caret up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/check.png",
+    "dimensions": "14x13",
+    "ratio": 1.077,
+    "subject": "check",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/circle-exclamtion.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle exclamtion",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#b0a0a0",
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/circle-half-stroke.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle half stroke",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#e0d0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/circle-xmark.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle xmark",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/circle.info.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle.info",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#c0b0a0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/clipboard.png",
+    "dimensions": "11x15",
+    "ratio": 0.733,
+    "subject": "clipboard",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#908080"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/cloud.png",
+    "dimensions": "14x9",
+    "ratio": 1.556,
+    "subject": "cloud",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/code.png",
+    "dimensions": "20x17",
+    "ratio": 1.176,
+    "subject": "code",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#e0d0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/comment.png",
+    "dimensions": "14x12",
+    "ratio": 1.167,
+    "subject": "comment",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/comments.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "comments",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/cursor.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "cursor",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#c0b0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/download.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "download",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/eliminated.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "eliminated",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/envelope.png",
+    "dimensions": "18x14",
+    "ratio": 1.286,
+    "subject": "envelope",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/envelopeNew.png",
+    "dimensions": "18x14",
+    "ratio": 1.286,
+    "subject": "envelopeNew",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#404050",
+      "#101030",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/file (1).png",
+    "dimensions": "14x18",
+    "ratio": 0.778,
+    "subject": "file",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#a0a090"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/file (2).png",
+    "dimensions": "14x18",
+    "ratio": 0.778,
+    "subject": "file",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/film.png",
+    "dimensions": "18x15",
+    "ratio": 1.2,
+    "subject": "film",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#a0a090"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/filter.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "filter",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/fire.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "fire",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/folder-open.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "folder open",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/folder.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "folder",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/font.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "font",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#e0e0d0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/gameControl.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "gameControl",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#c0b0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/gear.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "gear",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#000020"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/gift.png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "gift",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/globe.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "globe",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#d0c0b0",
+      "#b0a0a0",
+      "#c0c0b0",
+      "#302040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/grid-2.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "grid 2",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/grill-hot.png",
+    "dimensions": "16x17",
+    "ratio": 0.941,
+    "subject": "grill hot",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#202040",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/heart.png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "heart",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/house.png",
+    "dimensions": "18x17",
+    "ratio": 1.059,
+    "subject": "house",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/image.png",
+    "dimensions": "18x16",
+    "ratio": 1.125,
+    "subject": "image",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/keySquare.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "keySquare",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/list.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "list",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/location-dot.png",
+    "dimensions": "12x14",
+    "ratio": 0.857,
+    "subject": "location dot",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/magnifying-glass.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "magnifying glass",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#e0d0c0",
+      "#202030",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/microphone.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "microphone",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#303040",
+      "#101030",
+      "#707070"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/mine.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "mine",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040",
+      "#101030",
+      "#303040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/minus.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "minus",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/money-bill.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "money bill",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#101030",
+      "#303040",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/mouse.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "mouse",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/move.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "move",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/music.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "music",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#e0d0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/nextTwo.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "nextTwo",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/nextward.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "nextward",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/owner.png",
+    "dimensions": "17x16",
+    "ratio": 1.062,
+    "subject": "owner",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/paperclip.png",
+    "dimensions": "18x19",
+    "ratio": 0.947,
+    "subject": "paperclip",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/pause.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pause",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/pen-nib.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen nib",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/pen-to-square.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen to square",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/pen.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "pen",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/plus.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "plus",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/print.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "print",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#e0d0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/rocket.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "rocket",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#101030",
+      "#303040",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/rotate-left.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "rotate left",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/select.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "select",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/share-from-square.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "share from square",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/share.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "share",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/shield-halved.png",
+    "dimensions": "13x13",
+    "ratio": 1.0,
+    "subject": "shield halved",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/skeleton.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "skeleton",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#e0d0c0",
+      "#d0c0b0",
+      "#c0b0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/sparkles.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "sparkles",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/sun.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "sun",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#d0c0b0",
+      "#c0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/tag.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "tag",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#e0d0c0",
+      "#d0c0b0",
+      "#c0b0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/text.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "text",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/thumbs-down.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "thumbs down",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/thumbs-up.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "thumbs up",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/thumbtack.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "thumbtack",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#101030",
+      "#303040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/trash.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "trash",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#b0a0a0",
+      "#303040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/umbrella.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "umbrella",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#e0d0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/user.png",
+    "dimensions": "15x17",
+    "ratio": 0.882,
+    "subject": "user",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/video.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "video",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#303040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/volume.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "volume",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#101030",
+      "#c0c0b0",
+      "#102040",
+      "#102030"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/wand-magic-sparkles.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "wand magic sparkles",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#e0d0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/03_Duetone/xmark.png",
+    "dimensions": "11x11",
+    "ratio": 1.0,
+    "subject": "xmark",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#c0b0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/CREATOR/Duetone_Style-export.gif",
+    "dimensions": "90x90",
+    "ratio": 1.0,
+    "subject": "Duetone Style export",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/CREATOR/Duetone_Style.gif",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "Duetone Style",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/CREATOR/FAVICON 500%.png",
+    "dimensions": "660x660",
+    "ratio": 1.0,
+    "subject": "FAVICON 500%",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "favicon",
+    "dominantColors": [
+      "#808090",
+      "#707080",
+      "#506080",
+      "#8090a0"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/CREATOR/Header.png",
+    "dimensions": "272x128",
+    "ratio": 2.125,
+    "subject": "Header",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "brand header or hero",
+    "dominantColors": [
+      "#606070",
+      "#808090",
+      "#9090a0",
+      "#707080"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/CREATOR/LightMode 500%t.gif",
+    "dimensions": "480x160",
+    "ratio": 3.0,
+    "subject": "LightMode 500%t",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#506080",
+      "#90a0b0",
+      "#607090",
+      "#405070"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/CREATOR/LightMode.gif",
+    "dimensions": "96x32",
+    "ratio": 3.0,
+    "subject": "LightMode",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#90a0b0",
+      "#506080",
+      "#607090",
+      "#405070"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/CREATOR/WwyW5k.gif",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "WwyW5k",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0 [UPDATE 3]/CREATOR/XO2BsB.gif",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "XO2BsB",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/CREATOR/FAVICON 500%.png",
+    "dimensions": "660x660",
+    "ratio": 1.0,
+    "subject": "FAVICON 500%",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "favicon",
+    "dominantColors": [
+      "#707080",
+      "#808090",
+      "#606080",
+      "#b0b0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/CREATOR/Header.png",
+    "dimensions": "272x128",
+    "ratio": 2.125,
+    "subject": "Header",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "brand header or hero",
+    "dominantColors": [
+      "#606070",
+      "#808090",
+      "#9090a0",
+      "#707080"
+    ]
+  },
+  {
+    "path": "Icons 2.0/CREATOR/LightMode 500%t.gif",
+    "dimensions": "480x160",
+    "ratio": 3.0,
+    "subject": "LightMode 500%t",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#90a0b0",
+      "#506080",
+      "#607090",
+      "#405070"
+    ]
+  },
+  {
+    "path": "Icons 2.0/CREATOR/LightMode.gif",
+    "dimensions": "96x32",
+    "ratio": 3.0,
+    "subject": "LightMode",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#90a0b0",
+      "#506080",
+      "#607090",
+      "#405070"
+    ]
+  },
+  {
+    "path": "Icons 2.0/CREATOR/border-image.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "border image",
+    "category": "creator / brand graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#ffffff",
+      "#f0ffff"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/Duetone_Style11.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "Duetone Style11",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#404050",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/Duetone_Style12.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "Duetone Style12",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/arrow-right.png",
+    "dimensions": "14x14",
+    "ratio": 1.0,
+    "subject": "arrow right",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#202040",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/arrow-up.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "arrow up",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#202040",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/bars.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "bars",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#d0c0b0",
+      "#c0c0b0",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/bomb.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "bomb",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040",
+      "#c0c0b0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/calendar-days.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "calendar days",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#e0d0c0",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/camera-retro.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "camera retro",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#707070"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/caret-up.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "caret up",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/check.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "check",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/circle-xmark.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "circle xmark",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/clipboard.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "clipboard",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/cloud.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "cloud",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/comment.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "comment",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/download.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "download",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/envelope.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "envelope",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#101030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/file (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "file",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/file (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "file",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#202030",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/heart.png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "heart",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/house.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "house",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/image.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "image",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/location-dot.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "location dot",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0c0c0",
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/magnifying-glass.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "magnifying glass",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#e0d0c0",
+      "#202030",
+      "#d0c0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/paperclip.png",
+    "dimensions": "18x19",
+    "ratio": 0.947,
+    "subject": "paperclip",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/pen-nib.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "pen nib",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/shield-halved.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "shield halved",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#e0d0c0",
+      "#d0c0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/user.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "user",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#c0c0b0",
+      "#d0c0b0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/wand-magic-sparkles.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "wand magic sparkles",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#202030",
+      "#d0c0b0",
+      "#e0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone/Sprites/png/xmark.png",
+    "dimensions": "11x11",
+    "ratio": 1.0,
+    "subject": "xmark",
+    "category": "duotone pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#c0b0b0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Duetone_Style.gif",
+    "dimensions": "90x90",
+    "ratio": 1.0,
+    "subject": "Duetone Style",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#c0c0b0",
+      "#d0c0b0",
+      "#e0d0c0",
+      "#d0d0c0"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/Light_style-icons41.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "Light style icons41",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/arrow-right.png",
+    "dimensions": "15x15",
+    "ratio": 1.0,
+    "subject": "arrow right",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/arrow-up.png",
+    "dimensions": "13x13",
+    "ratio": 1.0,
+    "subject": "arrow up",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/bars.png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "bars",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/bell.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "bell",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/bomb.png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "bomb",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/calendar-days (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "calendar days",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/calendar-days (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "calendar days",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/camera-retro (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "camera retro",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/camera-retro (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "camera retro",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/caret-up (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "caret up",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/caret-up (2).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "caret up",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/check.png",
+    "dimensions": "13x13",
+    "ratio": 1.0,
+    "subject": "check",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/circle-xmark.png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "circle xmark",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/cloud (1).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "cloud",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/cloud (2).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "cloud",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/comment (1).png",
+    "dimensions": "16x16",
+    "ratio": 1.0,
+    "subject": "comment",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/comment (2).png",
+    "dimensions": "14x14",
+    "ratio": 1.0,
+    "subject": "comment",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/download (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "download",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/download (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "download",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/envelope (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "envelope",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/envelope (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "envelope",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/file (1).png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "file",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/file (2).png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "file",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/hearth.png",
+    "dimensions": "14x14",
+    "ratio": 1.0,
+    "subject": "hearth",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/house (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "house",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/house (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "house",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/image (1).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "image",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/image (2).png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "image",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/location-dot.png",
+    "dimensions": "14x14",
+    "ratio": 1.0,
+    "subject": "location dot",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/magnifying-glass.png",
+    "dimensions": "18x18",
+    "ratio": 1.0,
+    "subject": "magnifying glass",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/paperclip.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "paperclip",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/pen-nib (1).png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "pen nib",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/pen-nib (2).png",
+    "dimensions": "12x12",
+    "ratio": 1.0,
+    "subject": "pen nib",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/shield-halved.png",
+    "dimensions": "19x19",
+    "ratio": 1.0,
+    "subject": "shield halved",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/user (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "user",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/user (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "user",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/wand-magic-sparkles (1).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "wand magic sparkles",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030",
+      "#202040"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/wand-magic-sparkles (2).png",
+    "dimensions": "17x17",
+    "ratio": 1.0,
+    "subject": "wand magic sparkles",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light/sprites/xmark.png",
+    "dimensions": "13x13",
+    "ratio": 1.0,
+    "subject": "xmark",
+    "category": "light pixel icon",
+    "recommendedPlacement": "small interface details and inline iconography",
+    "dominantColors": [
+      "#202030"
+    ]
+  },
+  {
+    "path": "Icons 2.0/Light_style-icons.gif",
+    "dimensions": "95x95",
+    "ratio": 1.0,
+    "subject": "Light style icons",
+    "category": "pixel graphic",
+    "recommendedPlacement": "decorative/editorial accent",
+    "dominantColors": [
+      "#202030"
+    ]
+  }
+]

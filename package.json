@@ -1,0 +1,8 @@
+{
+  "name": "omar-yussuf-digital-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev", "build": "ASTRO_TELEMETRY_DISABLED=1 astro build", "preview": "ASTRO_TELEMETRY_DISABLED=1 astro preview", "import:wordpress": "python3 scripts/import-wxr.py" },
+  "dependencies": { "astro": "^5.7.0", "sharp": "^0.34.5" }
+}

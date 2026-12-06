@@ -1,0 +1,12 @@
+---
+import Shell from '../../layouts/Shell.astro';
+import { posts, categories, categorySlug, href, routeFor, formatDate } from '../../lib.js';
+const sorted=[...posts].sort((a,b)=>b.date.localeCompare(a.date));
+const text=(html='')=>html.replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
+---
+<Shell title="All Module Posts" description="All university work posts grouped under six module categories.">
+  <main id="main" class="wrap listing-page"><div class="breadcrumbs"><a href={href('/university-work/')}>UNIVERSITY WORK</a><span>/</span><span>ALL POSTS</span></div><p class="eyebrow">UNIVERSITY ARCHIVE / 36 ENTRIES / 6 MODULES</p><h1>All module<br /><em>posts.</em></h1><p class="listing-intro">University submissions in date order. Browse by module category.</p>
+    <nav class="filter-row" aria-label="Browse university modules"><a href={href('/journal/')}>ALL POSTS <b>36</b></a>{categories.map(c=><a href={href(`/category/${categorySlug(c)}/`)}>{c}</a>)}</nav>
+    <div class="journal-list">{sorted.map((post,i)=><a href={href(routeFor(post))} class="journal-row"><span class="row-no">{String(i+1).padStart(2,'0')}</span><span class="row-category">{post.categories[0]}</span><span class="row-title"><strong>{post.title}</strong><small>{text(post.excerpt || post.content).slice(0,120)}…</small></span><time datetime={post.date}>{formatDate(post.date)}</time><b class="row-arrow">↗</b></a>)}</div>
+  </main>
+</Shell>
