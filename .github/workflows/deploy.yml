@@ -34,7 +34,7 @@ jobs:
         env:
           SITE_URL: https://omar-fy.github.io
           BASE_PATH: /
-      - name: Upload Pages artifact
+      - name: Package built files for GitHub Pages
         uses: actions/upload-pages-artifact@v3
         with:
           path: dist

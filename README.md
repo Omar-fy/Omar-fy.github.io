@@ -39,6 +39,8 @@ git push origin main
 
 The included workflow runs for pushes to `main`; its deployment status and published URL appear in the Actions tab.
 
+GitHub Actions packages the generated `dist` folder as a Pages artifact for deployment. This is an internal deployment step, not a file-upload feature on the website. Keep the workflow and set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
+
 If you instead use a repository project site such as `owner.github.io/repository-name/`, set `BASE_PATH: /repository-name/` in `.github/workflows/deploy.yml` and change `SITE_URL` to the final public origin. All site navigation and static assets use Astro's base URL.
 
 ## Portfolio structure
@@ -51,7 +53,32 @@ No separate custom domain was specified. To use one, add the domain in **Setting
 
 ## Updating content
 
-The source WXR is retained locally at `omaryussuf.WordPress.2026-12-05.xml` and is ignored by Git because it contains private WordPress records. After replacing it locally with a newer WXR, run `npm run import:wordpress` to regenerate the structured content, inventory, migration report and supplied asset copies. Review `migration-report.md` and `content-inventory.csv`, then commit and push the result. Keep any new upload files in the matching `public/assets` directory and update the report. Private WXR records are counted in the report but excluded from public content data and deployment.
+### Add a university post
+
+Create a Markdown file under `src/content/university-posts/`, for example `src/content/university-posts/2026-river-study.md`:
+
+```md
+---
+title: "River study"
+date: "2026-12-06"
+slug: "river-study"
+module: "Creative Industries"
+excerpt: "A short summary for the module and journal listings."
+tags: ["research", "fieldwork"]
+---
+
+Write the post here. Markdown headings, links, lists, and images are supported.
+```
+
+The module must match a name in `src/data/modules.json`. Posts use the route `/YYYY/MM/DD/slug/` and appear automatically in the module page, journal, related category links, and sitemap.
+
+### Add a module
+
+Add its display name as a new string in `src/data/modules.json`, then use the exact same name in the post's `module` field. The module page appears even before it has posts. A sample post template is in `content-templates/university-post.md`.
+
+To publish updates, commit and push to `main`; the Pages workflow rebuilds the site. You can edit or add Markdown files locally or in GitHub's file editor. For media, place the file in `public/assets/` and link to it from Markdown, such as `![Project image](/assets/university/river-study.jpg)`.
+
+The source WXR is retained locally at `omaryussuf.WordPress.2026-12-05.xml` and is ignored by Git because it contains private WordPress records. If replacing it with a newer export, run `npm run import:wordpress` to regenerate the structured content, inventory, migration report and supplied asset copies. The importer preserves any extra names already in `src/data/modules.json`. Review the reports before committing. Private WXR records are excluded from public content data and deployment.
 
 ## Media and migration notes
 

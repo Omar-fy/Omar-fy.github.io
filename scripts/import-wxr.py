@@ -84,6 +84,13 @@ def main():
                'wordCount':len(re.findall(r'\w+',re.sub(r'<[^>]+>',' ',raw)))}
         entries.append(entry)
         for c in cats: taxonomy[c]+=1
+    modules_file = ROOT/'src/data/modules.json'
+    existing_modules=[]
+    if modules_file.exists():
+        try: existing_modules=json.loads(modules_file.read_text())
+        except (json.JSONDecodeError, OSError): existing_modules=[]
+    module_names=sorted(set(existing_modules) | set(taxonomy))
+    modules_file.write_text(json.dumps(module_names,ensure_ascii=False,indent=2)+'\n')
     record_inventory=Counter((txt(item,'wp:post_type'),txt(item,'wp:status')) for item in all_items)
     OUT.parent.mkdir(exist_ok=True,parents=True); OUT.write_text(json.dumps({'site':site,'entries':entries,'attachments':attachments,'navigation':sorted(menus,key=lambda x:x['order']),'otherRecords':other_records,'recordInventory':[{'type':k[0],'status':k[1],'count':v} for k,v in sorted(record_inventory.items())]},ensure_ascii=False,indent=2))
     projects_entry=next((e for e in entries if e['type']=='page' and e['slug']=='projects'),None)

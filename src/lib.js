@@ -1,4 +1,6 @@
 import data from './data/content.json';
+import moduleNames from './data/modules.json';
+import { getCollection } from 'astro:content';
 
 export const entries = data.entries;
 export const pages = entries.filter((entry) => entry.type === 'page');
@@ -25,3 +27,54 @@ export const renderContent = (entry) => (entry.content || '').replace(/\b(href)=
 export const basePath = import.meta.env.BASE_URL.replace(/\/$/, '');
 export const href = (path) => `${basePath}${path.startsWith('/') ? path : `/${path}`}`;
 export const formatDate = (date) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(`${date.slice(0, 10)}T12:00:00`));
+
+const plainExcerpt = (markdown) => markdown
+  .replace(/```[\s\S]*?```/g, ' ')
+  .replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1')
+  .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1')
+  .replace(/^\s{0,3}#{1,6}\s+/gm, '')
+  .replace(/[>*_~`#]/g, ' ')
+  .replace(/<[^>]*>/g, ' ')
+  .replace(/\s+/g, ' ')
+  .trim()
+  .slice(0, 240);
+
+export async function getSiteContent() {
+  const authoredPosts = await getCollection('universityPosts');
+  const allowedModules = new Set(moduleNames);
+  const unknownModules = [...new Set(authoredPosts.map((post) => post.data.module).filter((name) => !allowedModules.has(name)))];
+  if (unknownModules.length) {
+    throw new Error(`Add these module names to src/data/modules.json before building: ${unknownModules.join(', ')}`);
+  }
+
+  const markdownPosts = authoredPosts.map((post) => ({
+    id: `markdown:${post.id}`,
+    source: 'markdown',
+    sourceId: post.id,
+    type: 'post',
+    status: 'publish',
+    title: post.data.title,
+    slug: post.data.slug,
+    date: post.data.date,
+    modified: post.data.date,
+    link: '',
+    excerpt: post.data.excerpt || plainExcerpt(post.body || ''),
+    content: post.body || '',
+    categories: [post.data.module],
+    tags: post.data.tags,
+    images: [],
+    wordCount: (post.body || '').trim().split(/\s+/).filter(Boolean).length,
+  }));
+
+  const entries = [...data.entries, ...markdownPosts];
+  const posts = entries.filter((entry) => entry.type === 'post');
+  const categories = [...new Set([...moduleNames, ...posts.flatMap((post) => post.categories)])].sort();
+  const routes = new Map();
+  for (const entry of entries) {
+    const route = routeFor(entry);
+    if (routes.has(route)) throw new Error(`Two content entries use the same route: ${route}`);
+    routes.set(route, entry.title);
+  }
+
+  return { entries, posts, categories };
+}
