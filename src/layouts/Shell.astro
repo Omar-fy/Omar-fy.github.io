@@ -43,12 +43,22 @@ const pageTitle = title === 'Omar Yussuf' ? title : `${title} — Omar Yussuf`;
       const cursor = document.querySelector('.bubble-cursor');
       if (window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && cursor) {
         document.documentElement.classList.add('bubble-cursor-on');
-        let x = -100, y = -100, tx = x, ty = y;
-        const move = (event) => { tx = event.clientX; ty = event.clientY; };
-        const tick = () => { x += (tx - x) * .2; y += (ty - y) * .2; cursor.style.setProperty('--cursor-x', `${x}px`); cursor.style.setProperty('--cursor-y', `${y}px`); requestAnimationFrame(tick); };
+        let frame = 0, pointerX = -100, pointerY = -100;
+        const move = (event) => {
+          pointerX = event.clientX;
+          pointerY = event.clientY;
+          if (frame) return;
+          frame = requestAnimationFrame(() => {
+            cursor.style.setProperty('--cursor-x', `${pointerX}px`);
+            cursor.style.setProperty('--cursor-y', `${pointerY}px`);
+            frame = 0;
+          });
+        };
         window.addEventListener('pointermove', move, { passive: true });
-        document.addEventListener('pointerover', (event) => cursor.classList.toggle('is-hover', Boolean(event.target.closest('a,button'))));
-        requestAnimationFrame(tick);
+        document.addEventListener('pointerover', (event) => {
+          const target = event.target;
+          cursor.classList.toggle('is-hover', target instanceof Element && Boolean(target.closest('a,button')));
+        });
       } else cursor?.remove();
     </script>
   </body>
