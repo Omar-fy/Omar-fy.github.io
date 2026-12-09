@@ -11,9 +11,13 @@ const pageTitle = title === 'Omar Yussuf' ? title : `${title} — Omar Yussuf`;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
+    <meta name="color-scheme" content="light dark" />
     <meta property="og:type" content="website" />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={description} />
@@ -21,15 +25,37 @@ const pageTitle = title === 'Omar Yussuf' ? title : `${title} — Omar Yussuf`;
     <meta property="og:image" content={new URL(href('/cloud-mark.svg'), Astro.site)} />
     <meta name="theme-color" content="#eaf2f5" />
     <link rel="icon" type="image/svg+xml" href={href('/cloud-mark.svg')} />
+    <script is:inline>
+      (() => {
+        try {
+          const saved = JSON.parse(localStorage.getItem('oy-display-settings') || '{}');
+          const root = document.documentElement;
+          root.dataset.theme = saved.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+          document.querySelector('meta[name="theme-color"]')?.setAttribute('content', root.dataset.theme === 'dark' ? '#111b2a' : '#eaf2f5');
+          root.dataset.textScale = String(saved.textScale || 1);
+          root.dataset.readingWidth = String(Boolean(saved.readingWidth));
+          root.dataset.reduceMotion = String(saved.reduceMotion ?? matchMedia('(prefers-reduced-motion: reduce)').matches);
+        } catch {}
+      })();
+    </script>
     <slot name="head" />
     <script type="application/ld+json" set:html={JSON.stringify({ '@context':'https://schema.org', '@type':'Person', name:'Omar Yussuf', url:Astro.site, email:'yussf.om05@gmail.com', description })}></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href={href('/')} aria-label="Omar Yussuf home"><span class="brand-mark">OY</span><span class="brand-copy"><strong>OMAR YUSSUF</strong><small>SOFTWARE · DATA · DIGITAL EXPERIENCES</small></span></a>
+      <a class="brand" href={href('/')} aria-label="Omar Yussuf home"><span class="brand-mark">OY</span><span class="brand-copy"><strong>OMAR YUSSUF</strong><small>I make accessible software and data tools.</small></span></a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu">MENU <span>+</span></button>
       <nav class="main-nav" id="site-menu" aria-label="Main navigation"><a href={href('/')}>Home</a><a href={href('/projects/')}>Projects</a><a href="https://github.com/Omar-fy" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="nav-contact" href={href('/#cv-request')}>Request CV <span>↗</span></a></nav>
+      <details class="display-tools">
+        <summary aria-label="Open display and accessibility settings">DISPLAY <span aria-hidden="true">☼</span></summary>
+        <div class="display-panel" id="display-panel" aria-label="Display and accessibility settings">
+          <fieldset class="display-setting"><legend>Colour theme</legend><div class="display-choice-row"><button type="button" data-theme-choice="light" aria-pressed="false">Light</button><button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button></div></fieldset>
+          <div class="display-setting"><span class="display-label">Text size</span><div class="text-size-controls"><button type="button" id="text-smaller" aria-label="Decrease text size">A−</button><output id="text-size-value" aria-live="polite">100%</output><button type="button" id="text-larger" aria-label="Increase text size">A+</button></div></div>
+          <label class="display-switch"><input type="checkbox" id="reading-width-toggle" /> <span>Comfortable reading width</span></label>
+          <label class="display-switch"><input type="checkbox" id="motion-toggle" /> <span>Reduce motion</span></label>
+        </div>
+      </details>
     </header>
     <slot />
     <footer class="site-footer"><div class="footer-mark">OY<span>☁</span></div><p>SOFTWARE / DATA<br />DIGITAL EXPERIENCES.</p><div class="footer-links"><a href="https://github.com/Omar-fy" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="mailto:yussf.om05@gmail.com">CONTACT ↗</a></div><small>© {new Date().getFullYear()} OMAR YUSSUF <span>SELECTED PROFESSIONAL WORK</span></small></footer>
@@ -40,8 +66,52 @@ const pageTitle = title === 'Omar Yussuf' ? title : `${title} — Omar Yussuf`;
         const open = menu.classList.toggle('is-open');
         document.querySelector('.menu-toggle')?.setAttribute('aria-expanded', String(open));
       });
+      const root = document.documentElement;
+      const settingKey = 'oy-display-settings';
+      const textScales = [0.9, 1, 1.1, 1.2];
+      let textScale = Number(root.dataset.textScale) || 1;
+      const themeColor = document.querySelector('meta[name="theme-color"]');
+      const saveSettings = () => {
+        try { localStorage.setItem(settingKey, JSON.stringify({ theme: root.dataset.theme, textScale, readingWidth: root.dataset.readingWidth === 'true', reduceMotion: root.dataset.reduceMotion === 'true' })); } catch {}
+      };
+      const syncDisplayControls = () => {
+        document.querySelectorAll('[data-theme-choice]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.themeChoice === root.dataset.theme)));
+        const textOutput = document.querySelector('#text-size-value');
+        if (textOutput) textOutput.textContent = `${Math.round(textScale * 100)}%`;
+        const readingToggle = document.querySelector('#reading-width-toggle');
+        if (readingToggle) readingToggle.checked = root.dataset.readingWidth === 'true';
+        const motionToggle = document.querySelector('#motion-toggle');
+        if (motionToggle) motionToggle.checked = root.dataset.reduceMotion === 'true';
+      };
+      document.querySelectorAll('[data-theme-choice]').forEach((button) => button.addEventListener('click', () => {
+        root.dataset.theme = button.dataset.themeChoice;
+        themeColor?.setAttribute('content', root.dataset.theme === 'dark' ? '#111b2a' : '#eaf2f5');
+        syncDisplayControls();
+        saveSettings();
+      }));
+      document.querySelector('#text-smaller')?.addEventListener('click', () => {
+        textScale = textScales[Math.max(0, textScales.indexOf(textScale) - 1)];
+        root.dataset.textScale = String(textScale);
+        syncDisplayControls();
+        saveSettings();
+      });
+      document.querySelector('#text-larger')?.addEventListener('click', () => {
+        textScale = textScales[Math.min(textScales.length - 1, textScales.indexOf(textScale) + 1)];
+        root.dataset.textScale = String(textScale);
+        syncDisplayControls();
+        saveSettings();
+      });
+      document.querySelector('#reading-width-toggle')?.addEventListener('change', (event) => {
+        root.dataset.readingWidth = String(event.currentTarget.checked);
+        saveSettings();
+      });
+      document.querySelector('#motion-toggle')?.addEventListener('change', (event) => {
+        root.dataset.reduceMotion = String(event.currentTarget.checked);
+        saveSettings();
+      });
+      syncDisplayControls();
       const cursor = document.querySelector('.bubble-cursor');
-      if (window.matchMedia('(pointer: fine)').matches && !window.matchMedia('(prefers-reduced-motion: reduce)').matches && cursor) {
+      if (window.matchMedia('(pointer: fine)').matches && root.dataset.reduceMotion !== 'true' && cursor) {
         document.documentElement.classList.add('bubble-cursor-on');
         let frame = 0, pointerX = -100, pointerY = -100;
         const move = (event) => {

@@ -9,6 +9,17 @@ const projectDisplay = (title, description) => ({ 'SQUISH': 'Hand-tracking parti
   <header class="portfolio-title"><p class="eyebrow">GITHUB / PROJECT ARCHIVE</p><h1>Projects<br /><em>on GitHub.</em></h1><p class="portfolio-deck">Software and interactive projects. Each entry links to its GitHub repository.</p><a class="bubble-button bubble-button-primary" href="https://github.com/Omar-fy" target="_blank" rel="noopener noreferrer">VISIT MY GITHUB <span>↗</span></a></header>
   <section class="project-repo-callout"><span class="repo-index">GITHUB PROFILE</span><div><p class="eyebrow">ALL REPOSITORIES</p><h2>Omar-fy<br />on GitHub.</h2><p>Open the complete repository list on GitHub.</p><div class="project-tags"><span>ALL PROJECTS</span><span>CODE</span><span>PORTFOLIO</span></div></div><a href="https://github.com/Omar-fy" target="_blank" rel="noopener noreferrer" aria-label="View Omar Yussuf's GitHub profile">↗</a></section>
   <div class="section-heading project-list-heading"><p class="eyebrow">ALL PROJECTS / {String(projects.length).padStart(2,'0')}</p><h2>All<br /><span>projects.</span></h2><p class="repo-note">Explore the code, notes and project history on GitHub.</p></div>
-  <section class="professional-grid" aria-label="GitHub projects">{projects.map((project,index)=><article class="professional-card"><div class="professional-card-top"><span>{String(index+1).padStart(2,'0')} / REPOSITORY</span><span class="pixel-cross">✳</span></div><ProjectMedia title={project.title} /><h3>{project.title}</h3><p>{projectDisplay(project.title, project.description)}</p><div class="project-tags">{project.technologies.filter((tag)=>!(/\bAI\b|\bML\b/i.test(tag))).map(tag=><span>{tag}</span>)}</div><a href={project.url} target="_blank" rel="noopener noreferrer">VIEW PROJECT <b>↗</b></a></article>)}</section>
+  <div class="project-view-switch" role="group" aria-label="Project view density"><span>VIEW</span><button type="button" data-view-choice="compact" aria-pressed="false">COMPACT</button><button type="button" data-view-choice="expanded" aria-pressed="true">EXPANDED</button></div>
+  <section class="professional-grid" id="project-grid" data-view="expanded" aria-label="GitHub projects">{projects.map((project,index)=><article class="professional-card"><div class="professional-card-top"><span>{String(index+1).padStart(2,'0')} / REPOSITORY</span><span class="pixel-cross">✳</span></div><ProjectMedia title={project.title} /><h3>{project.title}</h3><p>{projectDisplay(project.title, project.description)}</p><div class="project-tags">{project.technologies.filter((tag)=>!(/\bAI\b|\bML\b/i.test(tag))).map(tag=><span>{tag}</span>)}</div><a href={project.url} target="_blank" rel="noopener noreferrer">VIEW PROJECT <b>↗</b></a></article>)}</section>
   <div class="portfolio-bottom"><span>CODE / EXPERIMENTS / SYSTEMS</span><a class="bubble-button bubble-button-dark" href={href('/#cv-request')}>REQUEST MY CV ↗</a></div>
 </main>
+<script>
+  const grid = document.querySelector<HTMLElement>('#project-grid');
+  const viewButtons = document.querySelectorAll<HTMLButtonElement>('[data-view-choice]');
+  viewButtons.forEach((button) => button.addEventListener('click', () => {
+    const view = button.dataset.viewChoice;
+    if (!grid || !view) return;
+    grid.dataset.view = view;
+    viewButtons.forEach((choice) => choice.setAttribute('aria-pressed', String(choice === button)));
+  }));
+</script>

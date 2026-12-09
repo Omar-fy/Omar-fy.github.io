@@ -7,8 +7,8 @@ const imageLimit = compact && title === 'Oneiro' ? 2 : compact ? 1 : Infinity;
 const images = (media.images || []).slice(0, imageLimit);
 ---
 {(videos.length || images.length) && <div class="project-media-shell">
-<div class:list={['project-media', compact && 'project-media-compact', compact && title === 'Oneiro' && 'project-media-pair']} aria-label={`${title} media previews`}>
-  {videos.map((video) => <figure><video controls playsinline preload="none" aria-label={video.label}><source src={video.src} /></video><figcaption>{video.label}</figcaption></figure>)}
+<div class:list={['project-media', compact && 'project-media-compact', title === 'Oneiro' && 'project-media-gallery']} aria-label={`${title} media previews`} role={title === 'Oneiro' ? 'region' : undefined} tabindex={title === 'Oneiro' ? 0 : undefined}>
+  {videos.map((video) => <figure><video controls playsinline preload="none" poster={video.poster} aria-label={video.label}><source src={video.src} /></video><figcaption>{video.label}</figcaption></figure>)}
   {images.map((image) => <figure><a class="project-image-link" href={image.src} data-image-viewer data-image-alt={image.alt} data-image-caption={`${title} / ${image.label || 'GAME ART'}`} aria-label={`View full size: ${image.alt}`} aria-haspopup="dialog"><img src={image.src} alt={image.alt} loading="lazy" /><span class="image-view-hint" aria-hidden="true">＋ VIEW</span></a><figcaption>{title} / {image.label || 'GAME ART'}</figcaption></figure>)}
 </div>
 {images.length > 0 && <dialog class="project-lightbox" aria-label={`${title} image viewer`}>

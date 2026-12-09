@@ -1,13 +1,13 @@
 {
   "SQUISH": {
     "videos": [
-      { "src": "/assets/projects/demos/squish-demo.mov", "label": "SQUISH installation demo" },
-      { "src": "/assets/projects/demos/squish-body-demo.mov", "label": "SQUISH body tracking demo" }
+      { "src": "/assets/projects/demos/squish-demo.mov", "poster": "/assets/projects/posters/squish-demo.webp", "label": "SQUISH installation demo" },
+      { "src": "/assets/projects/demos/squish-body-demo.mov", "poster": "/assets/projects/posters/squish-body-demo.webp", "label": "SQUISH body tracking demo" }
     ]
   },
   "AgriSense": {
     "videos": [
-      { "src": "/assets/projects/demos/agrisense-demo.mov", "label": "AgriSense project demo" }
+      { "src": "/assets/projects/demos/agrisense-demo.mov", "poster": "/assets/projects/posters/agrisense-demo.webp", "label": "AgriSense project demo" }
     ]
   },
   "Oneiro": {
