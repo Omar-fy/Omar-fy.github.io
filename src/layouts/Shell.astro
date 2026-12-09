@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import { href } from '../lib.js';
-const { title = 'Omar Yussuf', description = 'Creative computing projects and university work by Omar Yussuf.', canonicalPath = Astro.url.pathname } = Astro.props;
+const { title = 'Omar Yussuf', description = 'Selected software, data and digital experience projects by Omar Yussuf.', canonicalPath = Astro.url.pathname } = Astro.props;
 const canonical = new URL(href(canonicalPath), Astro.site);
 const pageTitle = title === 'Omar Yussuf' ? title : `${title} — Omar Yussuf`;
 ---
@@ -27,12 +27,12 @@ const pageTitle = title === 'Omar Yussuf' ? title : `${title} — Omar Yussuf`;
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
     <header class="site-header">
-      <a class="brand" href={href('/')} aria-label="Omar Yussuf home"><span class="brand-mark">OY</span></a>
+      <a class="brand" href={href('/')} aria-label="Omar Yussuf home"><span class="brand-mark">OY</span><span class="brand-copy"><strong>OMAR YUSSUF</strong><small>SOFTWARE · DATA · DIGITAL EXPERIENCES</small></span></a>
       <button class="menu-toggle" aria-expanded="false" aria-controls="site-menu">MENU <span>+</span></button>
-      <nav class="main-nav" id="site-menu" aria-label="Main navigation"><a href={href('/')}>Home</a><a href={href('/projects/')}>Projects</a><a href={href('/university-work/')}>University work</a></nav>
+      <nav class="main-nav" id="site-menu" aria-label="Main navigation"><a href={href('/')}>Home</a><a href={href('/projects/')}>Projects</a><a href="https://github.com/Omar-fy" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="nav-contact" href={href('/#cv-request')}>Request CV <span>↗</span></a></nav>
     </header>
     <slot />
-    <footer class="site-footer"><div class="footer-mark">OY<span>☁</span></div><p>CREATIVE COMPUTING<br />PROJECTS & COURSEWORK.</p><div class="footer-links"><a href="https://github.com/Omar-fy" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="mailto:yussf.om05@gmail.com">CONTACT ↗</a></div><small>© {new Date().getFullYear()} OMAR YUSSUF <span>PROJECTS / UNIVERSITY WORK</span></small></footer>
+    <footer class="site-footer"><div class="footer-mark">OY<span>☁</span></div><p>SOFTWARE / DATA<br />DIGITAL EXPERIENCES.</p><div class="footer-links"><a href="https://github.com/Omar-fy" target="_blank" rel="noopener noreferrer">GITHUB ↗</a><a href="mailto:yussf.om05@gmail.com">CONTACT ↗</a></div><small>© {new Date().getFullYear()} OMAR YUSSUF <span>SELECTED PROFESSIONAL WORK</span></small></footer>
     <div class="bubble-cursor" aria-hidden="true"><span></span></div>
     <script is:inline>
       const menu = document.querySelector('.main-nav');

@@ -1,10 +1,8 @@
 ---
 import Shell from '../layouts/Shell.astro';
 import ProjectMedia from '../components/ProjectMedia.astro';
-import { getSiteContent, href } from '../lib.js';
+import { href } from '../lib.js';
 import projects from '../data/projects.json';
-const { categories } = await getSiteContent();
-const modulesCount = categories.length;
 const featuredProjects = ['SQUISH', 'AgriSense', 'Oneiro'].map((title) => projects.find((project) => project.title === title)).filter(Boolean);
 const projectDisplay = (title, description) => ({
   'SQUISH': 'Hand-tracking particle installation using p5.js and real-time gesture control.',
@@ -13,15 +11,28 @@ const projectDisplay = (title, description) => ({
   'AgriSense 2.0': 'Improved data pipelines, analytics and system architecture.'
 }[title] || description);
 ---
-<Shell title="Omar Yussuf" description="Omar Yussuf — creative computing projects and university work.">
+<Shell title="Omar Yussuf" description="Selected software, data and digital experience projects by Omar Yussuf.">
   <main id="main" class="home-shell">
     <section class="cloud-hero wrap">
-      <div class="bubble-hero-copy"><h1>Portfolio</h1><p class="bubble-intro">I’m Omar, a Creative Computing student at the University of Southampton. I build with Python, SQL and web technologies, focusing on accessible tools, practical data systems and thoughtful user experiences.</p><div class="bubble-actions"><a class="bubble-button bubble-button-primary" href={href('/projects/')}>VIEW PROJECTS <span>↗</span></a><a class="bubble-link" href={href('/university-work/')}>UNIVERSITY WORK <span>↗</span></a></div></div>
+      <div class="bubble-hero-copy"><h1>Portfolio</h1><p class="bubble-intro">I’m Omar Yussuf. I build accessible tools, practical data systems and thoughtful digital experiences using Python, SQL and web technologies.</p><div class="bubble-actions"><a class="bubble-button bubble-button-primary" href={href('/projects/')}>VIEW PROJECTS <span>↗</span></a><a class="bubble-link" href={href('/#cv-request')}>REQUEST MY CV <span>↗</span></a></div></div>
       <div class="cloud-scene" aria-hidden="true"><div class="cloud-puff cloud-puff-main"><span>OY</span></div><div class="cloud-puff cloud-puff-small"></div><div class="cloud-puff cloud-puff-tiny"></div><span class="orbit-label">PROJECTS<br />& COURSEWORK</span></div>
     </section>
     <section class="featured-section wrap"><div class="featured-heading"><div><h2>Three starred projects.</h2></div><a class="bubble-link" href={href('/projects/')}>ALL PROJECTS <span>↗</span></a></div>
       <div class="star-project-grid">{featuredProjects.map((project,index)=><article class={`star-project star-project-${index+1}`}><span class="star-project-label"><span>★</span> FEATURED / 0{index+1}</span><ProjectMedia title={project.title} compact /><div class="star-project-body"><div class="project-tags">{project.technologies.filter((tag)=>!(/\bAI\b|\bML\b/i.test(tag))).map(tag=><span>{tag}</span>)}</div><h3>{project.title}</h3><p>{projectDisplay(project.title, project.description)}</p><a class="star-project-open" href={project.url} target="_blank" rel="noopener noreferrer">OPEN REPOSITORY ↗</a></div></article>)}</div>
     </section>
-    <section class="university-bubble wrap"><div><h2>Modules &<br />submissions.</h2><p>Browse all module categories and the posts filed under each one.</p><a class="bubble-button bubble-button-dark" href={href('/university-work/')}>VIEW MODULES <span>↗</span></a></div><span class="university-bubble-count">{String(modulesCount).padStart(2,'0')}<br /><small>MODULES</small></span></section>
+    <section class="cv-request wrap" id="cv-request" aria-labelledby="cv-heading"><div class="cv-request-copy"><p class="bubble-kicker">AVAILABLE ON REQUEST</p><h2 id="cv-heading">Need my CV?</h2><p>Send a short request and I’ll get back to you with a copy.</p><span class="cv-note">YOUR DETAILS ARE ONLY USED TO RESPOND TO THIS REQUEST.</span></div><form class="cv-request-form" id="cv-request-form"><label for="cv-name">Your name</label><input id="cv-name" name="name" autocomplete="name" required /><label for="cv-email">Email address</label><input id="cv-email" name="email" type="email" autocomplete="email" required /><label for="cv-context">A note <span>(optional)</span></label><textarea id="cv-context" name="note" rows="3" placeholder="Role, team or anything I should know"></textarea><button class="bubble-button bubble-button-dark" type="submit">REQUEST A COPY <span>↗</span></button><p class="cv-form-status" id="cv-form-status" role="status" aria-live="polite"></p></form></section>
   </main>
+  <script>
+    const form = document.querySelector<HTMLFormElement>('#cv-request-form');
+    form?.addEventListener('submit', (event) => {
+      event.preventDefault();
+      const values = new FormData(form);
+      const name = String(values.get('name') || '');
+      const email = String(values.get('email') || '');
+      const note = String(values.get('note') || '');
+      const body = `Hi Omar,\n\nI’d like to request a copy of your CV.\n\nName: ${name}\nEmail: ${email}\n${note ? `Note: ${note}\n` : ''}`;
+      document.querySelector('#cv-form-status')!.textContent = 'Your email app will open with the request ready to send.';
+      window.location.href = `mailto:yussf.om05@gmail.com?subject=${encodeURIComponent('CV request from ' + name)}&body=${encodeURIComponent(body)}`;
+    });
+  </script>
 </Shell>
